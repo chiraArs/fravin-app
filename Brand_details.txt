@@ -1,0 +1,13 @@
+App: Fravîn
+
+Colors:
+text/Primary: #2A1F1B
+Status/olive: #4F7A3C
+Brand/Primary: #A12B3C
+Brand/Saffron: #E8A33D
+Border/Default: #E8DCCB
+Background/tint: #.F5ECDF
+Background/Surface: #FFFFFF
+
+Font: Plus Jakarta Sans
+Weights: Regular, Medium, SemiBold, Bold
