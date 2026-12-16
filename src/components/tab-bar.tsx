@@ -48,7 +48,7 @@ export function TabBar({ state, emitter, navigateToTab }: BottomTabBarProps) {
             key={route.key}
             onPress={onPress}
             accessibilityRole="tab"
-            accessibilityState={{ selected: focused }}
+            aria-selected={focused}
             accessibilityLabel={tab.label}
             style={({ pressed }) => [styles.item, pressed && styles.pressed]}>
             <View style={[styles.iconPill, focused && styles.iconPillActive]}>

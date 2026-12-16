@@ -23,7 +23,7 @@ export function Button({ label, onPress, variant = 'primary', disabled, icon, st
       disabled={disabled}
       accessibilityRole="button"
       accessibilityLabel={label}
-      accessibilityState={{ disabled: !!disabled }}
+      aria-disabled={!!disabled}
       style={({ pressed }) => [
         styles.base,
         primary ? styles.primary : styles.secondary,

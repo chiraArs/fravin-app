@@ -23,7 +23,7 @@ export function StarPicker({ value, onChange, invalid }: Props) {
             key={n}
             onPress={() => onChange(n)}
             accessibilityRole="radio"
-            accessibilityState={{ checked: n === value }}
+            aria-checked={n === value}
             accessibilityLabel={`${n} star${n === 1 ? '' : 's'}`}
             style={({ pressed }) => [styles.star, pressed && styles.pressed]}>
             <Ionicons name="star" size={STAR} color={filled ? Colors.saffron : Colors.border} />

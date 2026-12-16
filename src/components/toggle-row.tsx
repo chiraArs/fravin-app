@@ -29,7 +29,7 @@ export function ToggleRow({ label, value, onChange }: Props) {
       onPress={() => onChange(!value)}
       accessibilityRole="switch"
       accessibilityLabel={label}
-      accessibilityState={{ checked: value }}
+      aria-checked={value}
       style={({ pressed }) => [styles.row, pressed && styles.pressed]}>
       <Text style={styles.label} numberOfLines={1}>
         {label}

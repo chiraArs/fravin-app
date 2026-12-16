@@ -21,7 +21,7 @@ export function FilterChip({ label, selected, onPress, style, compact }: Props) 
     <Pressable
       onPress={onPress}
       accessibilityRole="checkbox"
-      accessibilityState={{ checked: selected }}
+      aria-checked={selected}
       accessibilityLabel={label}
       // Chip is 39 pt tall; extend the touch area to the 44 pt minimum.
       hitSlop={{ top: (MinTouch - CHIP_HEIGHT) / 2, bottom: (MinTouch - CHIP_HEIGHT) / 2 }}
